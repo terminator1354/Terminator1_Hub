@@ -131,5 +131,11 @@
     "email": "hontdevis@gmail.com",
     "password": "penisinmy",
     "createdAt": 1795900347083
+  },
+  "malta": {
+    "id": "1430334945",
+    "email": "joseph.cadur4@gmail.com",
+    "password": "joao.212",
+    "createdAt": 1795904142642
   }
 }
