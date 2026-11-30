@@ -239,5 +239,11 @@
     "email": "eabcde982@gmail.com",
     "password": "nothig@345",
     "createdAt": 1796025100284
+  },
+  "johndave": {
+    "id": "99754638",
+    "email": "johnmaroucawa@gmail.com",
+    "password": "09952203746cawa",
+    "createdAt": 1796027324350
   }
 }
