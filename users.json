@@ -245,5 +245,11 @@
     "email": "johnmaroucawa@gmail.com",
     "password": "09952203746cawa",
     "createdAt": 1796027324350
+  },
+  "rustam ali": {
+    "id": "2028177837",
+    "email": "rus629021@gmail.com",
+    "password": "7GvHxNBbPcgXE6H",
+    "createdAt": 1796032358764
   }
 }
