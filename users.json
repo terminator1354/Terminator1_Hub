@@ -269,5 +269,11 @@
     "email": "rosbergkauan705@gmail.com",
     "password": "KAUAN998817",
     "createdAt": 1796066401419
+  },
+  "car Jonson": {
+    "id": "1169951442",
+    "email": "babalusilva777@gmail.com",
+    "password": "naza@007",
+    "createdAt": 1796076231057
   }
 }
