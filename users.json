@@ -287,5 +287,11 @@
     "email": "tanmaynarang2007@gmail.com",
     "password": "1029384756",
     "createdAt": 1796117818867
+  },
+  "banam": {
+    "id": "481111311",
+    "email": "baonam0504133@gmail.com",
+    "password": "baonam5040",
+    "createdAt": 1796123460950
   }
 }
