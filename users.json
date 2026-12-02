@@ -335,5 +335,11 @@
     "email": "dvan32748@gmail.com",
     "password": "Terminator1_free",
     "createdAt": 1796186671233
+  },
+  "Yoshi": {
+    "id": "753029128",
+    "email": "nervken75@gmail.com",
+    "password": "Z159753z159753z",
+    "createdAt": 1796211688084
   }
 }
