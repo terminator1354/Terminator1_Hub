@@ -419,5 +419,11 @@
     "email": "jeremybasay@gmail.com",
     "password": "Pandesal",
     "createdAt": 1796356810509
+  },
+  "Gojo": {
+    "id": "1294205288",
+    "email": "e17720908@gmail.com",
+    "password": "x5Te94DyD4rreug",
+    "createdAt": 1796363258769
   }
 }
