@@ -491,5 +491,11 @@
     "email": "soarespereiraanaclara635@gmail.com",
     "password": "eusoumau123",
     "createdAt": 1796434651192
+  },
+  "shape": {
+    "id": "428918735",
+    "email": "payshape7@gmail.com",
+    "password": "shape12345",
+    "createdAt": 1796436379083
   }
 }
